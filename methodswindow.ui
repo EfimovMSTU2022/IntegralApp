@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>methodsWindow</class>
+ <widget class="QDialog" name="methodsWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>448</width>
+    <height>478</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Методы</string>
+  </property>
+  <property name="windowIcon">
+   <iconset theme="QIcon::ThemeIcon::HelpAbout"/>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">methodsWindow {
+    background-color: rgb(232, 248, 255);
+}
+
+QLabel {
+    color: black; 
+}
+
+QLineEdit, QTextEdit, QPlainTextEdit {
+    background-color: white; 
+    color: black; 
+    border: 1px solid #ccc;
+}
+
+QPushButton {
+    background-color: rgb(63, 108, 161); 
+    color: white; 
+    border: none;
+    padding: 5px; 
+    border-radius: 5px; 
+}
+
+QPushButton:hover {
+    background-color: rgb(84, 128, 179);
+}
+
+QPushButton:pressed {
+    background-color: rgb(107, 141, 181);
+}
+
+QPushButton#btn_clear {
+	 background-color: rgb(204, 27, 27);
+}
+
+QPushButton#btn_clear:hover {
+	 background-color: rgb(204, 57, 57);
+}
+
+QPushButton#btn_clear:pressed {
+	 background-color: rgb(207, 83, 83);
+}
+
+QRadioButton {
+    color: black; 
+}</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>110</x>
+     <y>230</y>
+     <width>251</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>14</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Здесь будут методы</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
